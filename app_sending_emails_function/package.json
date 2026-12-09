@@ -11,6 +11,6 @@
   "description": "",
   "dependencies": {
     "dotenv": "^16.4.5",
-    "nodemailer": "^6.9.16"
+    "nodemailer": "^10.6.5"
   }
 }
